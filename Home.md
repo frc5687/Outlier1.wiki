@@ -1,0 +1,7 @@
+Welcome to the Outlier1 wiki!
+
+## Resources:
+[FRC Java Programming Guide]
+(https://wpilib.screenstepslive.com/s/4485/m/13809)
+
+[Team 254 Java Style Guide](https://docs.google.com/document/d/1gMsSANhnIE8b1mUcJgBJa87dqTzh7N4hOPB8679nu7E/edit?usp=sharing)
