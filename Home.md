@@ -8,3 +8,6 @@ Welcome to the Outlier1 wiki!
 
 [Xbox Gamepad Layout]
 (http://www.team358.org/files/programming/ControlSystem2015-2019/images/XBoxControlMapping.jpg)
+
+[Team 2168's programming tutorials]
+(http://team2168.org/index.php/resources/programming)
